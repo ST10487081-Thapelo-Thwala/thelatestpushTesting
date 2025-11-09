@@ -1,0 +1,7 @@
+MOVIE TICKET REPORT
+**********************************
+MOVIE NAME: Napoleon
+MOVIE TICKET PRICE: R 23.0
+NUMBER OF TICKETS: 12
+TOTAL TICKET PRICE: R 314.64
+**********************************
